@@ -1,0 +1,43 @@
+name: project2
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.1
+  get_storage: ^2.1.1
+  google_maps_flutter: ^2.3.0
+  cupertino_icons: ^1.0.8
+  device_preview: ^1.2.0
+  google_sign_in: ^6.1.1
+  uuid: ^4.5.2
+  image_picker: ^0.8.7+5
+  file_picker: ^10.3.7
+  get: ^4.7.3
+  flutter_image_compress: ^2.1.0
+  http: ^1.1.0
+  cached_network_image: ^3.3.0
+  dio: ^5.9.0
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.1
+  geocoding: ^2.0.5
+  geolocator: ^14.0.2
+  permission_handler: ^10.4.0
+  cloudinary_public: ^0.23.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/gif/
